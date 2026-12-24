@@ -960,8 +960,8 @@
   /* ================= 7. PRICING ================= */
   .price-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
     align-items: stretch;
   }
   .price-card {
@@ -1467,6 +1467,7 @@
 
   /* ================= RESPONSIVE BREAKPOINTS ================= */
   @media (max-width: 1024px) {
+    .price-grid { grid-template-columns: repeat(2, 1fr); }
     .why-grid { grid-template-columns: repeat(3, 1fr); }
     .steps { grid-template-columns: repeat(3, 1fr); }
     .foot-grid { grid-template-columns: repeat(2, 1fr); }
@@ -1905,6 +1906,19 @@
 
     <div class="price-grid">
       <article class="price-card rv">
+        <h3>ATS-Friendly CV &amp; Resume</h3>
+        <div class="price-amount">₹199</div>
+        <div class="price-note">Basic CV · Editable starting price</div>
+        <ul>
+          <li>ATS-friendly formatting</li>
+          <li>Clean recruiter-ready layout</li>
+          <li>Fresher &amp; experienced options</li>
+          <li>PDF delivery &amp; quick revisions</li>
+        </ul>
+        <button class="btn sm" type="button" data-enquire="ATS-Friendly CV & Resume">Get Your CV Today</button>
+      </article>
+
+      <article class="price-card rv">
         <h3>Starter Graphic</h3>
         <div class="price-amount">₹199</div>
         <div class="price-note">Editable sample starting price</div>
@@ -2094,6 +2108,7 @@
       <label>Select Service
         <select id="fService" required>
           <option value="Website Design & Development">Website Design &amp; Development</option>
+          <option value="ATS-Friendly CV & Resume">ATS-Friendly CV &amp; Resume</option>
           <option value="Graphic Design & Posters">Graphic Design &amp; Posters</option>
           <option value="Social Media & Digital Marketing">Social Media &amp; Digital Marketing</option>
           <option value="Additional Digital Services">Additional Digital Services</option>
